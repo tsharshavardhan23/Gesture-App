@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GestureOS</title>
+
+  <link rel="stylesheet" href="style.css">
+
+  <!-- MediaPipe -->
+  <script src="https://cdn.jsdelivr.net/npm/@mediapipe/camera_utils/camera_utils.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@mediapipe/drawing_utils/drawing_utils.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@mediapipe/hands/hands.js"></script>
+</head>
+<body>
+
+<div class="topbar">
+  <h1>GestureOS</h1>
+  <p>Virtual Mouse • Volume Control • AR Effects • Gesture Gaming</p>
+</div>
+
+<video class="input_video" autoplay playsinline></video>
+<canvas class="output_canvas"></canvas>
+
+<div class="hud">
+  <div id="gestureText">Gesture: None</div>
+  <div id="volumeText">Volume: 50%</div>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

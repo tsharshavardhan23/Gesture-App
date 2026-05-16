@@ -1,0 +1,58 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    overflow:hidden;
+    background:black;
+    font-family:Arial, Helvetica, sans-serif;
+    color:white;
+}
+
+video{
+    display:none;
+}
+
+canvas{
+    position:absolute;
+    top:0;
+    left:0;
+    width:100vw;
+    height:100vh;
+}
+
+.topbar{
+    position:absolute;
+    z-index:10;
+    top:20px;
+    left:20px;
+}
+
+.topbar h1{
+    font-size:40px;
+    color:orange;
+}
+
+.topbar p{
+    margin-top:5px;
+    color:#ccc;
+}
+
+.hud{
+    position:absolute;
+    right:20px;
+    top:20px;
+    z-index:10;
+    background:rgba(0,0,0,0.5);
+    padding:15px;
+    border-radius:15px;
+    border:1px solid orange;
+}
+
+#gestureText,
+#volumeText{
+    margin:10px 0;
+    font-size:18px;
+}
